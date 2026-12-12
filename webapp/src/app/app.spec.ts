@@ -7,6 +7,7 @@ import { routes } from './app.routes';
 
 describe('App', () => {
   beforeEach(async () => {
+    (globalThis as typeof globalThis & { PDDH_API_URL?: string }).PDDH_API_URL = 'http://localhost:9091';
     await TestBed.configureTestingModule({
       imports: [App],
       providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter(routes)],

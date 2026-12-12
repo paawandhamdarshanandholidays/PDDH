@@ -10,4 +10,4 @@ Build the executable JAR with:
 
 Set `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, and `JWT_SECRET` using Cloud Run environment configuration or Secret Manager. Point `DB_URL` at the existing `pddh` database, and retain the other microservice databases unchanged. Set `CORS_ALLOWED_ORIGINS` to the deployed frontend origin. Never commit credentials or signing keys.
 
-Build the container from `backend/` after packaging the JAR. Configure the frontend's runtime `PDDH_API_URL` to the deployed monolith URL.
+Build the container from `backend/` after packaging the JAR. Set the Cloud Run environment variable `CORS_ALLOWED_ORIGINS` to `https://paawan-dham-darshan-and-holidays.vercel.app`. Configure the frontend's runtime `PDDH_API_URL` to `https://paawan-dham-darshan-and-holidays.cloud.run` (no trailing slash); the Angular config uses this URL by default.

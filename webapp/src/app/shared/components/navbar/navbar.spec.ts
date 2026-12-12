@@ -42,6 +42,7 @@ describe('Navbar', () => {
 
     expect(links.some((link) => link.textContent?.trim() === 'Login'
       && link.getAttribute('routerLink') === '/admin/login')).toBe(true);
+    expect(links.some((link) => link.textContent?.includes('CEO login'))).toBe(false);
     expect(links.some((link) => link.textContent?.includes('Customer login'))).toBe(false);
   });
 });
