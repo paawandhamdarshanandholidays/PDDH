@@ -19,14 +19,13 @@ Use an Eclipse workspace folder separate from this project directory. Choose **F
 
 The Eclipse project name is `pddh-backend` to avoid collisions with a generic `backend` project. Its project metadata declares both Java and Maven natures; the POM remains the source of dependency and compiler settings.
 
-By default the application targets the supplied Neon `pddh` database as `pddh_admin` and listens on `http://localhost:9091`. Set `DB_PASSWORD` through your local environment or deployment secret store; never commit the password. Override the database values with environment variables as needed:
+By default the application connects to `jdbc:postgresql://localhost:5432/pddh` as `postgres` / `postgres` and listens on `http://localhost:9091`. Configure these environment variables as needed:
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
 | `SERVER_PORT` | `9091` | HTTP port |
-| `DB_URL` | Supplied Neon `pddh` connection (TLS required) | PostgreSQL JDBC URL |
-| `DB_USERNAME` | `pddh_admin` | PostgreSQL username |
-| `DB_PASSWORD` | (required) | PostgreSQL password; set as a secret |
+| `DB_URL` | `jdbc:postgresql://localhost:5432/pddh` | PostgreSQL JDBC URL |
+| `DB_USERNAME` / `DB_PASSWORD` | `postgres` | Database credentials |
 | `JWT_SECRET` | Local-development-only value | JWT signing secret; set a unique secret outside local development |
 | `CORS_ALLOWED_ORIGINS` | `http://localhost:4200` | Comma-separated frontend origins |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, `SMTP_FROM` | Empty/default SMTP settings | Password-reset email delivery |
