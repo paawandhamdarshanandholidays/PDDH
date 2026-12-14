@@ -30,10 +30,10 @@ import { UserRole } from '../../core/models/role.model';
           @if (rolesError()) { <p class="notice notice--error" role="alert">{{ rolesError() }}</p> }
         }
         <button class="button" type="submit" [disabled]="loading() || rolesLoading() || (!fixedRole() && roleOptions().length === 0)">{{ loading() ? 'Signing in…' : fixedRole() ? 'Sign in as ' + fixedRole()?.toLowerCase() : 'Sign in' }}</button>
-        @if (fixedRole() === 'CUSTOMER') { <p class="form-hint">New to Pawan Dham? <a routerLink="/register">Create a customer account</a>.</p> }
+        @if (fixedRole() === 'CUSTOMER') { <p class="form-hint">New to PaawanDham? <a routerLink="/register">Create a customer account</a>.</p> }
         @if (fixedRole() === 'CEO') { <p class="form-hint">First-time setup? <a routerLink="/ceo/register">Register the initial CEO account</a>.</p> }
         @if (role === 'CUSTOMER' || fixedRole() === 'CUSTOMER') { <p class="form-hint"><a routerLink="/forgot-password">Forgot your password?</a></p> }
-        <p class="form-hint">Authentication uses the configured Pawan Dham API at <code>/auth/login</code>.</p>
+        <p class="form-hint">Authentication uses the configured PaawanDham API at <code>/auth/login</code>.</p>
       </form>
     </section>
   `,

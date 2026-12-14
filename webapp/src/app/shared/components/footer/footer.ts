@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { ContactDetailsService } from '../../../core/services/contact-details.service';
 
 @Component({
   selector: 'app-footer',
@@ -9,4 +10,6 @@ import { RouterLink } from '@angular/router';
 })
 export class Footer {
   readonly year = new Date().getFullYear();
+
+  constructor(readonly contactDetails: ContactDetailsService) {}
 }

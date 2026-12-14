@@ -25,6 +25,7 @@ describe('website content API persistence', () => {
   let trips: TripService;
 
   beforeEach(() => {
+    (globalThis as typeof globalThis & { PDDH_API_URL?: string }).PDDH_API_URL = 'http://localhost:9091';
     sessionStorage.setItem('pddh.accessToken', 'test-token');
     sessionStorage.setItem('pddh.accountRole', 'ADMIN');
     TestBed.configureTestingModule({

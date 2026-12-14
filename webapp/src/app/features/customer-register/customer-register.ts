@@ -16,7 +16,7 @@ import { AuthService } from '../../core/services/auth.service';
   template: `
     <section class="admin-login-wrap">
       <form class="form-card admin-login" (ngSubmit)="submit()" #registerForm="ngForm">
-        <a class="text-link" routerLink="/home">← Back to Pawan Dham</a>
+        <a class="text-link" routerLink="/home">← Back to PaawanDham</a>
         <p class="eyebrow">Begin your next journey</p><h1>Create your account</h1>
         @if (error()) { <div class="notice notice--error" role="alert">{{ error() }}</div> }
         @if (created()) { <div class="notice notice--success" role="status">Your customer account is ready. <a routerLink="/login">Sign in to continue</a>.</div> }

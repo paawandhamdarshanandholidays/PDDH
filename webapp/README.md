@@ -14,7 +14,7 @@ Once the server is running, open your browser and navigate to `http://localhost:
 
 ## Backend API
 
-Start the unified backend from the repository's `backend` directory with `.\run-backend.ps1`. The frontend sends API requests to `http://localhost:9091` by default, using the existing `/auth` and `/api/...` routes. Set the runtime `globalThis.PDDH_API_URL` value to a different API origin when deploying the frontend and backend separately.
+Start the unified backend from the repository's `backend` directory with `.\run-backend.ps1`. When the frontend is opened on `localhost` or `127.0.0.1`, it sends API requests to `http://localhost:9091`. Other hosts default to `https://paawan-dham-darshan-and-holidays.cloud.run`. Both use the existing `/auth` and `/api/...` routes. Set `globalThis.PDDH_API_URL` to override the selected API origin.
 
 ## Code scaffolding
 

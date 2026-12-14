@@ -10,7 +10,7 @@ interface DashboardAction {
 }
 
 const roleCopy: Record<UserRole, { title: string; subtitle: string; actions: DashboardAction[] }> = {
-  CEO: { title: 'CEO dashboard', subtitle: 'Executive access to every Pawan Dham management area.', actions: [{ title: 'Open executive controls', description: 'Manage the business, team, listings and bookings.', link: '/ceo/dashboard', label: 'Open CEO dashboard' }] },
+  CEO: { title: 'CEO dashboard', subtitle: 'Executive access to every PaawanDham management area.', actions: [{ title: 'Open executive controls', description: 'Manage the business, team, listings and bookings.', link: '/ceo/dashboard', label: 'Open CEO dashboard' }] },
   ADMIN: { title: 'Administrator dashboard', subtitle: 'Oversee operations and manage manager, staff and customer profiles.', actions: [
     { title: 'Trips & journeys', description: 'Create, edit and feature the public trip catalogue.', link: '/admin/trips', label: 'Manage trips' },
     { title: 'Website content', description: 'Manage temples, places, hotels, events, offers and gallery images.', link: '/admin/content', label: 'Manage content' },
