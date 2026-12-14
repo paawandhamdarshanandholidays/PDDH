@@ -1,5 +1,5 @@
 server:
-  port: ${PORT:${SERVER_PORT:9091}}
+  port: ${PORT:${SERVER_PORT:8080}}
   tomcat:
     threads:
       max: ${SERVER_TOMCAT_THREADS_MAX:40}
