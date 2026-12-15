@@ -8,10 +8,9 @@
     <div>
       <h3>Plan your visit</h3>
       <a routerLink="/booking">Trip enquiry</a><a routerLink="/stay-booking">Dharamshala stay</a><a routerLink="/contact">Contact us</a>
-      <a href="tel:+917897321190">Call 7897321190</a>
       @for (details of contactDetails.items(); track details.id) {
+        <a [href]="'tel:' + details.phone">{{ details.phone }}</a>
         <a [href]="'mailto:' + details.email">{{ details.email }}</a>
-        <span class="footer-hours">Office hours: {{ details.officeHours }}</span>
       }
       <a routerLink="/admin/login">Staff portal</a>
     </div>
