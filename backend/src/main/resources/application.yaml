@@ -9,9 +9,9 @@ spring:
   application:
     name: pddh-backend
   datasource:
-    url: ${pddh-db-url:jdbc:postgresql://ep-misty-base-azmhej61-pooler.c-3.ap-southeast-1.aws.neon.tech/pddh?sslmode=require&channel_binding=require}
-    username: ${pddh-db-username:pddh_admin}
-    password: ${pddh-db-password:PDDH.sarvesh.1997}
+    url: ${DB_URL:jdbc:postgresql://ep-super-hill-bim72ekf-pooler.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require}
+    username: ${DB_USERNAME:neondb_owner}
+    password: ${DB_PASSWORD:}
     driver-class-name: org.postgresql.Driver
     hikari:
       maximum-pool-size: ${HIKARI_MAX_POOL_SIZE:5}
