@@ -9,9 +9,9 @@ spring:
   application:
     name: pddh-backend
   datasource:
-    url: ${DB_URL:jdbc:postgresql://ep-misty-base-azmhej61-pooler.c-3.ap-southeast-1.aws.neon.tech/pddh?sslmode=require&channel_binding=require}
-    username: ${DB_USERNAME:pddh_admin}
-    password: ${DB_PASSWORD:}
+    url: ${pddh-db-url:jdbc:postgresql://ep-misty-base-azmhej61-pooler.c-3.ap-southeast-1.aws.neon.tech/pddh?sslmode=require&channel_binding=require}
+    username: ${pddh-db-username:pddh_admin}
+    password: ${pddh-db-password:PDDH.sarvesh.1997}
     driver-class-name: org.postgresql.Driver
     hikari:
       maximum-pool-size: ${HIKARI_MAX_POOL_SIZE:5}
@@ -48,7 +48,7 @@ spring:
 
 app:
   jwt:
-    secret: ${JWT_SECRET:development-only-change-this-secret-32-bytes-minimum}
+    secret: ${pddh-jwt-secret:development-only-change-this-secret-32-bytes-minimum}
     expiration-ms: ${JWT_EXPIRATION_MS:3600000}
   idempotency:
     scope-secret: ${IDEMPOTENCY_SCOPE_SECRET:${app.jwt.secret}}
